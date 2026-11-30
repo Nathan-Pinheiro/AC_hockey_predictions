@@ -1,6 +1,9 @@
 /data_prepared
 .ipynb_checkpoints/
 .DS_Store
+.venv/
+.uv/
+.uv-cache/
 /data_analysis
 
 __pycache__/
