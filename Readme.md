@@ -33,8 +33,33 @@ uv sync
 uv run --with jupyter jupyter lab
 ```
 
+## Project structure :
+
+This project is divided in 3 main folders, that aims to answer each one of the 3 questions
+
+Each question is generaly split in 4 parts :
+
+- data preparation      The data preparation for nexts folders
+- analysis              A complete analysis of the question
+- prediction            The training and evaluation of the model onto the dataset available
+- validation            The predictions of the trained model on the validation dataset
+
 ## Notebooks :
 
-```javascript
-// Insert architecture here
-```
+penalty_minutes/    // Question C
+- 1-
+- 2-
+- 3-
+
+ranking/            // Question A
+- 1-data_preparation
+- 2-analysis
+- 3-predictions
+- 4-validations
+
+coach/              // Question B
+- 
+
+# AI use :
+
+// Insert AI use paragraph
