@@ -23,7 +23,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-RANKING_DIR = Path(__file__).resolve().parent
+RANKING_DIR = Path(__file__).resolve().parent.parent
 PROJECT_ROOT = RANKING_DIR.parent
 DATA_DIR = PROJECT_ROOT / "data"
 PREPARED_DIR = PROJECT_ROOT / "data_prepared"

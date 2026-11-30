@@ -12,3 +12,29 @@ Using the historical ice hockey data provided in this assignment, the goal is to
 
 
 For all project questions, you should assume that the day you are making the predictions is the day before the first game of a new season. The predictions are for that new season starting tomorrow.
+
+# Setup
+
+## Prerequisites
+- [uv](https://docs.astral.sh/uv/getting-started/installation/) installed
+- Python version defined in `.python-version` (uv will install it automatically if missing)
+
+## Installation
+
+```bash
+# Clone the repository
+git clone <repo-url>
+cd <repo-name>
+```
+
+```bash
+# Install dependencies and run the lab
+uv sync
+uv run --with jupyter jupyter lab
+```
+
+## Notebooks :
+
+```javascript
+// Insert architecture here
+```

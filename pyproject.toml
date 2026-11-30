@@ -1,0 +1,18 @@
+[project]
+name = "ac-hockey-predictions"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Nathan Pinheiro", email = "Empty" } ,
+    { name = "Jules Colombu", email = "Empty" } ,
+    { name = "Jules Colombu", email = "Empty" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.1",
+    "scikit-learn>=1.9.1",
+    "seaborn>=0.13.2",
+]
