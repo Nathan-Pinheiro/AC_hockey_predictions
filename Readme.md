@@ -82,6 +82,6 @@ What I've done without AI :
 
 My idea was to get in the end, a notebook, where you can just close all code cells, run them and read the .md cells and see the visualisations plotted, in order to fully understand and follow what was done.
 
-## Suzana : 
+## Susana : 
 
 ## Jules : 
