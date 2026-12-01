@@ -62,4 +62,26 @@ coach/              // Question B
 
 # AI use :
 
-// Insert AI use paragraph
+This pargraph will foreach of us explain how we used AI to help us working on this project.
+
+## Nathan : 
+
+For this project, I was mainly working on the ranking preditions. About this task, AI was used all along the process in different ways, but in an implementation level whether than a thinking process.
+
+I'm certain that using AI helped me having better results, by allowing me to focus about the decisions and having an high-level view of the situation whether than focusing on the implementation.
+
+To be more detailed about this :
+
+What I've done with AI :
+- the mockups of the models I intended to use
+- plots and all visualisations (that I refined afterward to better show what I want)
+
+What I've done without AI :
+- The decisions and the analysis of the situations (particularly the decision to do a walk forward, with a fixed k)
+- The reorganising, explaining part (all .md cells I've done are written by me. I think this is really important to explain and understand in a better way what have been done).
+
+My idea was to get in the end, a notebook, where you can just close all code cells, run them and read the .md cells and see the visualisations plotted, in order to fully understand and follow what was done.
+
+## Suzana : 
+
+## Jules : 
