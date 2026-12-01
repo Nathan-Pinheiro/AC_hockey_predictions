@@ -8,11 +8,15 @@ authors = [
     { name = "Jules Colombu", email = "Empty" } ,
     { name = "Jules Colombu", email = "Empty" }
 ]
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 dependencies = [
     "ipykernel>=7.4.0",
+    "ipython>=9.19.1",
+    "jupyter>=1.1.1",
     "matplotlib>=3.11.2",
+    "numpy>=2.4.6",
     "pandas>=3.1.1",
     "scikit-learn>=1.9.1",
     "seaborn>=0.13.2",
+    "xgboost==3.4.1",
 ]
